@@ -243,3 +243,9 @@ Pakai `logorun2.sh` di folder utama untuk versi terbaru.
 Dibuat oleh **vynnxidn** — VYNXIDN PROJECT
 
 `WELCOME TO VYNXIDN PROJECT`
+
+---
+
+## Tags
+
+#asciiart #asciianimation #terminalanimation #videotoascii #ascii #terminal #bash #python3 #ffmpeg #cli #termux #linux #animation #logoanimation #glitchart #hologram #matrix #textart #asciibanner #shellscript #opensource #github #viral
